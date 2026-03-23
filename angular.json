@@ -65,10 +65,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "smarthire-ai:build:production"
+              "buildTarget": "smarthire-ai:build:production"
             },
             "development": {
-              "browserTarget": "smarthire-ai:build:development"
+              "buildTarget": "smarthire-ai:build:development"
             }
           },
           "defaultConfiguration": "development"
