@@ -8,7 +8,7 @@ import { ChatRequest } from '../models/chat.model';
 
 @Injectable({ providedIn: 'root' })
 export class GeminiService {
-  private readonly apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${environment.geminiModel}:generateContent?key=${environment.geminiApiKey}`;
+  private readonly apiUrl = 'http://localhost:3002/api/gemini';
   private readonly http = inject(HttpClient);
 
   /**
@@ -175,7 +175,14 @@ Remember: Return ONLY the JSON object. No other text whatsoever.
     };
 
     return this.http.post<any>(this.apiUrl, body).pipe(
-      map((response: any) => response.candidates[0].content.parts[0].text)
+      map((response: any) => {
+        // If backend returns Gemini's response directly
+        if (response.candidates && response.candidates[0]?.content?.parts?.[0]?.text) {
+          return response.candidates[0].content.parts[0].text;
+        }
+        // If backend wraps or modifies the response
+        return response;
+      })
     );
   }
 
@@ -195,7 +202,12 @@ Remember: Return ONLY the JSON object. No other text whatsoever.
     };
 
     return this.http.post<any>(this.apiUrl, body).pipe(
-      map((response: any) => response.candidates[0].content.parts[0].text)
+      map((response: any) => {
+        if (response.candidates && response.candidates[0]?.content?.parts?.[0]?.text) {
+          return response.candidates[0].content.parts[0].text;
+        }
+        return response;
+      })
     );
   }
 
