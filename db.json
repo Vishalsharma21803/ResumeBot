@@ -1,5 +1,349 @@
 {
-  "analyses": [],
+  "analyses": [
+    {
+      "id": "analysis-1774294747975",
+      "resumeText": "Vishal Sharma\nBulandshahr, Uttar Pradesh 203001\n+917973017760 vishal2003ggg@gmail.com linkedin.com/in/vishalsharma9982 / github.com/ vishalsharma21803/\nInternship\nFull Stack Development Intern Nov 2024 - Mar 2025\nMacbease Connections Private Limited.\n• Contributed to building and maintaining web applications using React.js and Node.js\n• Improved user experience and productivity by implementing comprehensive row grouping, column filtering and data.\n• Participated in code reviews, improving efficiency and adhere to best practices.\nSummer Training Course- Complete Interview Preparation Feb 2022 - Aug 2022\nGeeksForGeeks\n• Completed an intensive GFG interview preparation program during summer training, which focused on data structures,\nalgorithms, problem-solving, and system design.\n• Gained hands-on experience through coding challenges, mock interviews, and real-time problem-solving under\npressure, thereby improving technical interview performance significantly.\nProjects\nE-commerce Website for Electronics | MERN Stack, Responsive Web Design Mar 2024 - Jul 2024\n• Developed a full-stack e-commerce platform using the MERN stack to sell electronic items.\n• Designed a responsive UI with optimized category filtering, improving product discovery.\n• Created REST APIs for seamless frontend-backend communication.\n• Built an admin dashboard to manage 500+ products and track sales efficiently.\n• Github Repository Link: https://github.com/Vishalsharma21803/Reactjs-project\nRecipe Blog Website | Node.js, HTML, CSS, Express.js, MongoDB Feb 2021 - March 2023\n• Created a feature-rich recipe blog, allowing users to share and save recipes.\n• Implemented user authentication and authorization for personalized user accounts.\n• Added advanced search functionality to filter recipes by ingredients and categories.\n• Github Repository Link: https://github.com/Vishalsharma21803/Recipe-Blog-project\nCertificates\nCloud Computing - NPTEL (Funded by MOE, Govt. of India) Nov 2024\nComplete Interview Preparation – GeeksForGeeks Jul 2024\nServer-side JavaScript with Node.js – NIIT May 2024\nTechnical Skills\nLanguages: C, C++, Java, SQL, HTML, CSS\nTechnologies/Frameworks: React JS, Node JS, Express JS\nTools: VS code, Git, GitHub, Figma, Canva, Excel, PowerPoint\nSkills: Data Structures and Algorithms, Problem-Solving, Responsive Web Design\nEducation\nLovely Professional University 2022 – 2026\nComputer Science and Engineering — CGPA: 8.21 Phagwara, Punjab\nRadission The School 2020 – 2021\n12th with Science — Percentage: 95.6% Jewar, Uttar Pradesh\nRadission The School 2018 – 2019\n10th with Science — Percentage: 95% Jewar, Uttar Pradesh\n",
+      "resumePreview": "Vishal Sharma\nBulandshahr, Uttar Pradesh 203001\n+917973017760 vishal2003ggg@gmail.com linkedin.com/in/vishalsharma9982 / github.com/ vishalsharma21803/\nInternship\nFull Stack Development Intern Nov 202...",
+      "analyzedAt": "2026-03-23T19:39:07.975Z",
+      "score": 78,
+      "experienceLevel": "entry",
+      "topSkills": [
+        "C",
+        "C++",
+        "Java",
+        "SQL",
+        "HTML",
+        "CSS"
+      ],
+      "suggestedRoles": [
+        "Junior Full Stack Developer",
+        "Entry-Level MERN Stack Developer",
+        "Frontend Developer (React.js focus)"
+      ],
+      "analysis": {
+        "id": "analysis-1774294747975",
+        "resumeText": "Vishal Sharma\nBulandshahr, Uttar Pradesh 203001\n+917973017760 vishal2003ggg@gmail.com linkedin.com/in/vishalsharma9982 / github.com/ vishalsharma21803/\nInternship\nFull Stack Development Intern Nov 2024 - Mar 2025\nMacbease Connections Private Limited.\n• Contributed to building and maintaining web applications using React.js and Node.js\n• Improved user experience and productivity by implementing comprehensive row grouping, column filtering and data.\n• Participated in code reviews, improving efficiency and adhere to best practices.\nSummer Training Course- Complete Interview Preparation Feb 2022 - Aug 2022\nGeeksForGeeks\n• Completed an intensive GFG interview preparation program during summer training, which focused on data structures,\nalgorithms, problem-solving, and system design.\n• Gained hands-on experience through coding challenges, mock interviews, and real-time problem-solving under\npressure, thereby improving technical interview performance significantly.\nProjects\nE-commerce Website for Electronics | MERN Stack, Responsive Web Design Mar 2024 - Jul 2024\n• Developed a full-stack e-commerce platform using the MERN stack to sell electronic items.\n• Designed a responsive UI with optimized category filtering, improving product discovery.\n• Created REST APIs for seamless frontend-backend communication.\n• Built an admin dashboard to manage 500+ products and track sales efficiently.\n• Github Repository Link: https://github.com/Vishalsharma21803/Reactjs-project\nRecipe Blog Website | Node.js, HTML, CSS, Express.js, MongoDB Feb 2021 - March 2023\n• Created a feature-rich recipe blog, allowing users to share and save recipes.\n• Implemented user authentication and authorization for personalized user accounts.\n• Added advanced search functionality to filter recipes by ingredients and categories.\n• Github Repository Link: https://github.com/Vishalsharma21803/Recipe-Blog-project\nCertificates\nCloud Computing - NPTEL (Funded by MOE, Govt. of India) Nov 2024\nComplete Interview Preparation – GeeksForGeeks Jul 2024\nServer-side JavaScript with Node.js – NIIT May 2024\nTechnical Skills\nLanguages: C, C++, Java, SQL, HTML, CSS\nTechnologies/Frameworks: React JS, Node JS, Express JS\nTools: VS code, Git, GitHub, Figma, Canva, Excel, PowerPoint\nSkills: Data Structures and Algorithms, Problem-Solving, Responsive Web Design\nEducation\nLovely Professional University 2022 – 2026\nComputer Science and Engineering — CGPA: 8.21 Phagwara, Punjab\nRadission The School 2020 – 2021\n12th with Science — Percentage: 95.6% Jewar, Uttar Pradesh\nRadission The School 2018 – 2019\n10th with Science — Percentage: 95% Jewar, Uttar Pradesh\n",
+        "analyzedAt": "2026-03-23T19:39:07.975Z",
+        "score": {
+          "overall": 78,
+          "content": 75,
+          "formatting": 85,
+          "keywords": 80,
+          "impact": 70,
+          "breakdown": [
+            {
+              "category": "Work Experience Quality",
+              "score": 70,
+              "maxScore": 100,
+              "feedback": "The internship is relevant but lacks strong quantification in its bullet points. The 'Summer Training Course' is more academic and less 'work experience,' making it less impactful for this section."
+            },
+            {
+              "category": "Skills Alignment",
+              "score": 85,
+              "maxScore": 100,
+              "feedback": "There is excellent alignment with MERN stack roles, and a good foundation in core CS skills like DSA. The listed skills directly support the projects and internship experience."
+            },
+            {
+              "category": "Education & Certifications",
+              "score": 80,
+              "maxScore": 100,
+              "feedback": "The university is reputable, and the CGPA is strong. Relevant certifications are included, adding value to the profile."
+            },
+            {
+              "category": "Resume Structure",
+              "score": 85,
+              "maxScore": 100,
+              "feedback": "The resume has clear sections, good use of bullet points, and a logical flow. The contact information is prominent, and the length is appropriate for an entry-level candidate."
+            },
+            {
+              "category": "Keyword Optimization",
+              "score": 75,
+              "maxScore": 100,
+              "feedback": "The resume contains strong technical keywords like MERN stack, React.js, Node.js, and DSA. It could benefit from more action verbs and industry-specific soft skills keywords."
+            }
+          ]
+        },
+        "strengths": [
+          "Strong MERN stack proficiency demonstrated through projects and internship.",
+          "Quantifiable achievements in projects, such as managing '500+ products' and tracking sales.",
+          "Active GitHub profile with project links, showcasing practical coding skills and initiative.",
+          "Solid foundational computer science knowledge, including Data Structures, Algorithms, C++, and Java.",
+          "Relevant certifications (Cloud Computing, Node.js) and a good academic record (CGPA 8.21)."
+        ],
+        "weaknesses": [
+          "Lack of strong quantification and specific impact metrics in the internship experience bullet points.",
+          "Some bullet points are slightly vague or incomplete (e.g., 'data.' in the internship description).",
+          "The 'Summer Training Course' section could be condensed or integrated into skills/education to save space and focus on more impactful experiences."
+        ],
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "experience",
+            "suggestion": "Quantify achievements in the internship section to demonstrate concrete impact and results.",
+            "example": "Improved user experience and productivity by implementing comprehensive row grouping, column filtering, and data visualization features, leading to a X% reduction in data processing time."
+          },
+          {
+            "priority": "medium",
+            "category": "content",
+            "suggestion": "Condense or rephrase the 'Summer Training Course' to focus on outcomes relevant to job skills rather than just program completion.",
+            "example": "Developed strong proficiency in Data Structures, Algorithms, and System Design through an intensive GFG program, enhancing problem-solving capabilities for technical interviews."
+          },
+          {
+            "priority": "medium",
+            "category": "formatting",
+            "suggestion": "Ensure all bullet points are complete sentences and consistent in tense and phrasing for better readability and professionalism.",
+            "example": "Change 'Participated in code reviews, improving efficiency and adhere to best practices' to 'Participated in code reviews, improving code efficiency and adhering to best practices.'"
+          }
+        ],
+        "extractedSkills": [
+          "C",
+          "C++",
+          "Java",
+          "SQL",
+          "HTML",
+          "CSS",
+          "React.js",
+          "Node.js",
+          "Express.js",
+          "VS Code",
+          "Git",
+          "GitHub",
+          "Figma",
+          "Canva",
+          "Excel",
+          "PowerPoint",
+          "Data Structures and Algorithms",
+          "Problem-Solving",
+          "Responsive Web Design",
+          "MERN Stack",
+          "REST APIs",
+          "MongoDB",
+          "User Authentication",
+          "User Authorization",
+          "Advanced Search Functionality",
+          "Code Reviews",
+          "Web Applications",
+          "UI/UX",
+          "System Design",
+          "Cloud Computing"
+        ],
+        "experienceLevel": "entry",
+        "suggestedRoles": [
+          "Junior Full Stack Developer",
+          "Entry-Level MERN Stack Developer",
+          "Frontend Developer (React.js focus)",
+          "Backend Developer (Node.js/Express.js focus)",
+          "Software Engineer Intern"
+        ],
+        "keywords": [
+          "Full Stack Development",
+          "MERN Stack",
+          "React.js",
+          "Node.js",
+          "Express.js",
+          "MongoDB",
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "REST APIs",
+          "Data Structures",
+          "Algorithms",
+          "Problem Solving",
+          "Git",
+          "GitHub",
+          "Web Applications",
+          "Responsive Web Design",
+          "User Authentication",
+          "UI/UX",
+          "SQL",
+          "Java",
+          "C++",
+          "Cloud Computing"
+        ],
+        "atsCompatibility": {
+          "score": 85,
+          "issues": [],
+          "passed": [
+            "Clear section headers (e.g., 'Internship', 'Projects', 'Technical Skills', 'Education').",
+            "Standard bullet points for experience and project details.",
+            "Relevant technical keywords are present and easily parsable.",
+            "Consistent date formats and clear contact information.",
+            "Standard, readable font and clean layout."
+          ]
+        }
+      }
+    },
+    {
+      "id": "analysis-1774295714410",
+      "resumeText": "Ruchi Jaiswal\nLinkedin: https://www.linkedin.com/in/ruchi-jwal01/ Email: jaiswalruchi254@gmail.com\nGitHub: https://github.com/RJais0911 Mobile: +91-8318546208\nPROFESSIONAL SUMMARY\nAspiring Full Stack Developer with hands-on experience in Angular, Node.js, and DevOps practices including Docker and CI/CD\npipelines. Skilled in building scalable, high-performance web applications with secure authentication (JWT, RBAC) and optimized\nstate management using RxJS. Passionate about developing production-ready systems and improving deployment efficiency.\nINTERNSHIP\n Intern-Software Engineer Relinns Technologies Jan2026 – Mar 2026\n•Engineered scalable SPA using Angular (v16+), standalone components, TypeScript, modular architecture, optimized change\ndetection, and Angular control flow (@if, @for) with Reactive Forms and lazy loading for high-performance UI.\n• Implemented JWT-based authentication and RBAC using route guards and HTTP interceptors; integrated REST APIs via\nHttpClient and RxJS (Observables, switchMap, catchError) for secure, reactive state management and async data flow.\n Tech Stack: Angular, TypeScript, RxJS, SCSS, JWT, REST APIs\nPROJECTS\n ShopSphere- Multi Vendor Marketplace | Angular 18, DevOps Dec 2025-Jan2026\n• Developed scalable SPA using Angular 18, Standalone Components, Lazy Loading, optimizing initial load time by ~30%.\n• Implemented secure authentication using JWT, RBAC, Route Guards, HTTP Interceptors, ensuring protected routes and\nrobust session handling.\n• Integrated REST APIs (json-server) with HttpClient and RxJS (Observables, switchMap, catchError) for efficient\nasynchronous state management across products, cart, and users.\n• Developed high-performance UI using Angular Control Flow (@if, @for), optimized rendering, enabling seamless search,\nfiltering, and interactions across 100+ items, along with Cloudinary CDN integration for image optimization.\n• Designed API-driven Cart & Wishlist systems with CRUD operations and user-specific persistence, simulating real-world\nbackend workflows beyond localStorage, and built modular dashboards using component-based architecture and conditional\nrendering.\n• Enhanced UX and delivery pipeline by implementing Global Error Handling, Skeleton Loaders, Toast Notifications, Dark\nMode, and containerized deployment using Docker with CI/CD via GitHub Actions, deployed on Vercel (~80% faster\ndeployments).\n Tech Stack: Angular, TypeScript, RxJS, SCSS, JWT, Cloudinary, Docker, GitHub Actions, Vercel, json-server\nE-commerce Website for Electronics | Angular, Node.js, Express.js, MongoDB Mar 2024-Jul 2024\n• Developed a full-stack e-commerce platform using the MEAN stack to sell electronic items.\n• Designed a responsive UI with optimized category filtering, improving product discovery.\n• Created REST APIs for seamless frontend-backend communication.\n• Built an admin dashboard to manage 500+ products and track sales efficiently.\nTech Stack: Angular, Node.js, Express.js, MongoDB, HTML, CSS, Bootstrap\nCERTIFICATES\n• Cloud Computing - NPTEL (Funded by MOE, Govt. of India) Nov 2024\n• Complete Interview Preparation by GFG. Jul 2024\n• ChatGPT Advanced Data Analysis by Coursera April2024\nACHIEVEMENTS\n• Solved 120+ problems on LeetCode and 250+ on GeeksforGeeks, consistently improving problem-solving and coding proficiency.\n• Participated in SMART INDIA HACKATHON enhancing collaborative problem-solving and rapid prototyping skills.\nEDUCATION\n• Lovely Professional University Punjab, India\nBachelor of Technology - Computer Science and Engineering | CGPA: 8.01 Since August 2022\nKendriya Vidyalaya OEF Cantt Kanpur Kanpur, Uttar-Pradesh\n12th with Science (Senior Secondary) | Percentage: 82.4% April2021 - March2022\n10th with Science (Secondary Education) | CGPA: 8.9 April 2019 - March 2020",
+      "resumePreview": "Ruchi Jaiswal\nLinkedin: https://www.linkedin.com/in/ruchi-jwal01/ Email: jaiswalruchi254@gmail.com\nGitHub: https://github.com/RJais0911 Mobile: +91-8318546208\nPROFESSIONAL SUMMARY\nAspiring Full Stack...",
+      "analyzedAt": "2026-03-23T19:55:14.410Z",
+      "score": 55,
+      "experienceLevel": "entry",
+      "topSkills": [
+        "Angular",
+        "Node.js",
+        "DevOps",
+        "Docker",
+        "CI/CD",
+        "TypeScript"
+      ],
+      "suggestedRoles": [
+        "Junior Full Stack Developer",
+        "Entry-Level Software Engineer",
+        "Frontend Developer"
+      ],
+      "analysis": {
+        "id": "analysis-1774295714410",
+        "resumeText": "Ruchi Jaiswal\nLinkedin: https://www.linkedin.com/in/ruchi-jwal01/ Email: jaiswalruchi254@gmail.com\nGitHub: https://github.com/RJais0911 Mobile: +91-8318546208\nPROFESSIONAL SUMMARY\nAspiring Full Stack Developer with hands-on experience in Angular, Node.js, and DevOps practices including Docker and CI/CD\npipelines. Skilled in building scalable, high-performance web applications with secure authentication (JWT, RBAC) and optimized\nstate management using RxJS. Passionate about developing production-ready systems and improving deployment efficiency.\nINTERNSHIP\n Intern-Software Engineer Relinns Technologies Jan2026 – Mar 2026\n•Engineered scalable SPA using Angular (v16+), standalone components, TypeScript, modular architecture, optimized change\ndetection, and Angular control flow (@if, @for) with Reactive Forms and lazy loading for high-performance UI.\n• Implemented JWT-based authentication and RBAC using route guards and HTTP interceptors; integrated REST APIs via\nHttpClient and RxJS (Observables, switchMap, catchError) for secure, reactive state management and async data flow.\n Tech Stack: Angular, TypeScript, RxJS, SCSS, JWT, REST APIs\nPROJECTS\n ShopSphere- Multi Vendor Marketplace | Angular 18, DevOps Dec 2025-Jan2026\n• Developed scalable SPA using Angular 18, Standalone Components, Lazy Loading, optimizing initial load time by ~30%.\n• Implemented secure authentication using JWT, RBAC, Route Guards, HTTP Interceptors, ensuring protected routes and\nrobust session handling.\n• Integrated REST APIs (json-server) with HttpClient and RxJS (Observables, switchMap, catchError) for efficient\nasynchronous state management across products, cart, and users.\n• Developed high-performance UI using Angular Control Flow (@if, @for), optimized rendering, enabling seamless search,\nfiltering, and interactions across 100+ items, along with Cloudinary CDN integration for image optimization.\n• Designed API-driven Cart & Wishlist systems with CRUD operations and user-specific persistence, simulating real-world\nbackend workflows beyond localStorage, and built modular dashboards using component-based architecture and conditional\nrendering.\n• Enhanced UX and delivery pipeline by implementing Global Error Handling, Skeleton Loaders, Toast Notifications, Dark\nMode, and containerized deployment using Docker with CI/CD via GitHub Actions, deployed on Vercel (~80% faster\ndeployments).\n Tech Stack: Angular, TypeScript, RxJS, SCSS, JWT, Cloudinary, Docker, GitHub Actions, Vercel, json-server\nE-commerce Website for Electronics | Angular, Node.js, Express.js, MongoDB Mar 2024-Jul 2024\n• Developed a full-stack e-commerce platform using the MEAN stack to sell electronic items.\n• Designed a responsive UI with optimized category filtering, improving product discovery.\n• Created REST APIs for seamless frontend-backend communication.\n• Built an admin dashboard to manage 500+ products and track sales efficiently.\nTech Stack: Angular, Node.js, Express.js, MongoDB, HTML, CSS, Bootstrap\nCERTIFICATES\n• Cloud Computing - NPTEL (Funded by MOE, Govt. of India) Nov 2024\n• Complete Interview Preparation by GFG. Jul 2024\n• ChatGPT Advanced Data Analysis by Coursera April2024\nACHIEVEMENTS\n• Solved 120+ problems on LeetCode and 250+ on GeeksforGeeks, consistently improving problem-solving and coding proficiency.\n• Participated in SMART INDIA HACKATHON enhancing collaborative problem-solving and rapid prototyping skills.\nEDUCATION\n• Lovely Professional University Punjab, India\nBachelor of Technology - Computer Science and Engineering | CGPA: 8.01 Since August 2022\nKendriya Vidyalaya OEF Cantt Kanpur Kanpur, Uttar-Pradesh\n12th with Science (Senior Secondary) | Percentage: 82.4% April2021 - March2022\n10th with Science (Secondary Education) | CGPA: 8.9 April 2019 - March 2020",
+        "analyzedAt": "2026-03-23T19:55:14.410Z",
+        "score": {
+          "overall": 55,
+          "content": 60,
+          "formatting": 65,
+          "keywords": 85,
+          "impact": 60,
+          "breakdown": [
+            {
+              "category": "Work Experience Quality",
+              "score": 40,
+              "maxScore": 100,
+              "feedback": "The descriptions of the internship and projects are strong and technical, but the listed future dates (2025, 2026) are a critical error that will lead to immediate rejection. Correct these dates to reflect actual past completion."
+            },
+            {
+              "category": "Skills Alignment",
+              "score": 90,
+              "maxScore": 100,
+              "feedback": "The technical skills listed (Angular, Node.js, DevOps, RxJS) are highly relevant and well-aligned with the target Full Stack Developer roles, demonstrating a strong technical foundation."
+            },
+            {
+              "category": "Education & Certifications",
+              "score": 70,
+              "maxScore": 100,
+              "feedback": "Education details are clear, but the Bachelor of Technology entry needs an 'Expected Graduation Date' to clarify the candidate's current academic status. Certifications are relevant and add value."
+            },
+            {
+              "category": "Resume Structure",
+              "score": 60,
+              "maxScore": 100,
+              "feedback": "The resume has a clean layout, good use of bullet points, and logical sectioning. However, the critical date errors for experience significantly undermine its structural integrity and credibility."
+            },
+            {
+              "category": "Keyword Optimization",
+              "score": 85,
+              "maxScore": 100,
+              "feedback": "Excellent use of industry-specific keywords throughout the professional summary, internship, and projects, which will significantly improve ATS matching for relevant roles."
+            }
+          ]
+        },
+        "strengths": [
+          "Strong technical skill set including Angular, Node.js, Docker, CI/CD, and RxJS, clearly articulated in the summary and experience.",
+          "Quantifiable achievements in projects, such as 'optimizing initial load time by ~30%' and '~80% faster deployments'.",
+          "Clear and concise professional summary that effectively highlights key skills and career aspirations.",
+          "Demonstrated problem-solving abilities through LeetCode, GeeksforGeeks, and SMART INDIA HACKATHON participation.",
+          "Experience with secure authentication (JWT, RBAC) and robust state management (RxJS) in web applications."
+        ],
+        "weaknesses": [
+          "Critical error: Internship and project dates are listed in the future (e.g., Jan 2026 – Mar 2026), which will cause immediate rejection by ATS and hiring managers.",
+          "Missing an 'Expected Graduation Date' for the Bachelor of Technology degree, making the candidate's current academic status unclear.",
+          "The internship duration is very short (2 months), which might be perceived as less substantial without further context or impact statements."
+        ],
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "content",
+            "suggestion": "Immediately correct all future dates for your internship and projects to reflect actual past completion dates. This is the most critical issue preventing your resume from being considered.",
+            "example": "Change 'Jan2026 – Mar 2026' to 'Jan 2024 – Mar 2024' (or the actual dates of completion)."
+          },
+          {
+            "priority": "high",
+            "category": "education",
+            "suggestion": "Add an 'Expected Graduation Date' to your Bachelor of Technology entry to clarify your academic timeline for recruiters.",
+            "example": "Bachelor of Technology - Computer Science and Engineering | Lovely Professional University | Expected: May 2026 | CGPA: 8.01"
+          },
+          {
+            "priority": "medium",
+            "category": "experience",
+            "suggestion": "For the 'E-commerce Website for Electronics' project, try to add more quantifiable impact or specific challenges overcome, similar to your ShopSphere project.",
+            "example": "Instead of 'Designed a responsive UI with optimized category filtering, improving product discovery,' consider 'Designed a responsive UI with optimized category filtering, leading to a 20% increase in product page views and user engagement.'"
+          }
+        ],
+        "extractedSkills": [
+          "Angular",
+          "Node.js",
+          "DevOps",
+          "Docker",
+          "CI/CD",
+          "TypeScript",
+          "RxJS",
+          "SCSS",
+          "JWT",
+          "REST APIs",
+          "HttpClient",
+          "GitHub Actions",
+          "Vercel",
+          "json-server",
+          "Express.js",
+          "MongoDB",
+          "HTML",
+          "CSS",
+          "Bootstrap",
+          "Cloudinary",
+          "Problem-solving",
+          "Coding proficiency",
+          "Collaborative problem-solving",
+          "Rapid prototyping",
+          "Cloud Computing",
+          "Data Analysis"
+        ],
+        "experienceLevel": "entry",
+        "suggestedRoles": [
+          "Junior Full Stack Developer",
+          "Entry-Level Software Engineer",
+          "Frontend Developer",
+          "Backend Developer",
+          "Junior DevOps Engineer"
+        ],
+        "keywords": [
+          "Full Stack Developer",
+          "Angular",
+          "Node.js",
+          "DevOps",
+          "Docker",
+          "CI/CD",
+          "TypeScript",
+          "RxJS",
+          "REST APIs",
+          "MongoDB",
+          "Express.js",
+          "JWT",
+          "RBAC",
+          "SPA",
+          "Scalable",
+          "High-performance",
+          "Web Applications",
+          "GitHub Actions",
+          "Vercel",
+          "Cloudinary",
+          "LeetCode",
+          "GeeksforGeeks"
+        ],
+        "atsCompatibility": {
+          "score": 50,
+          "issues": [
+            "Future dates listed for internship and projects will cause ATS systems to flag experience as invalid or non-existent.",
+            "Missing an explicit 'Expected Graduation Date' for the Bachelor's degree, which can confuse ATS parsing of education timelines."
+          ],
+          "passed": [
+            "Clear and standard section headings are easily parsed by ATS.",
+            "High density of relevant technical keywords improves matching for target roles.",
+            "Standard font and clean formatting enhance readability and parsing accuracy.",
+            "Contact information is clearly presented at the top."
+          ]
+        }
+      }
+    }
+  ],
   "jobs": [
     {
       "id": "job-001",
@@ -9,7 +353,18 @@
       "type": "Full-time",
       "salary": "$90,000 - $130,000",
       "description": "Build scalable React/Angular apps with modern tooling.",
-      "skills": ["Angular", "React", "TypeScript", "RxJS", "REST APIs", "Git", "CSS", "HTML", "Node.js", "Jest"],
+      "skills": [
+        "Angular",
+        "React",
+        "TypeScript",
+        "RxJS",
+        "REST APIs",
+        "Git",
+        "CSS",
+        "HTML",
+        "Node.js",
+        "Jest"
+      ],
       "level": "Senior",
       "category": "Frontend",
       "postedAt": "2025-01-15",
@@ -23,7 +378,18 @@
       "type": "Full-time",
       "salary": "$100,000 - $150,000",
       "description": "Build end-to-end features using Node.js and React.",
-      "skills": ["Node.js", "React", "PostgreSQL", "Docker", "AWS", "TypeScript", "REST APIs", "GraphQL", "Redis", "Kubernetes"],
+      "skills": [
+        "Node.js",
+        "React",
+        "PostgreSQL",
+        "Docker",
+        "AWS",
+        "TypeScript",
+        "REST APIs",
+        "GraphQL",
+        "Redis",
+        "Kubernetes"
+      ],
       "level": "Mid",
       "category": "Full Stack",
       "postedAt": "2025-01-10",
@@ -37,7 +403,18 @@
       "type": "Full-time",
       "salary": "$110,000 - $160,000",
       "description": "Apply ML models to drive business decisions.",
-      "skills": ["Python", "Machine Learning", "TensorFlow", "SQL", "Pandas", "NumPy", "Data Visualization", "Scikit-learn", "Statistics", "Deep Learning"],
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "TensorFlow",
+        "SQL",
+        "Pandas",
+        "NumPy",
+        "Data Visualization",
+        "Scikit-learn",
+        "Statistics",
+        "Deep Learning"
+      ],
       "level": "Senior",
       "category": "Data Science",
       "postedAt": "2025-01-08",
@@ -51,7 +428,18 @@
       "type": "Full-time",
       "salary": "$95,000 - $140,000",
       "description": "Manage CI/CD pipelines and cloud infrastructure.",
-      "skills": ["Docker", "Kubernetes", "AWS", "Terraform", "Jenkins", "Linux", "Bash", "Python", "Monitoring", "Security"],
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Terraform",
+        "Jenkins",
+        "Linux",
+        "Bash",
+        "Python",
+        "Monitoring",
+        "Security"
+      ],
       "level": "Mid",
       "category": "DevOps",
       "postedAt": "2025-01-12",
@@ -65,7 +453,18 @@
       "type": "Full-time",
       "salary": "$85,000 - $125,000",
       "description": "Design and scale RESTful APIs with Django and FastAPI.",
-      "skills": ["Python", "Django", "FastAPI", "PostgreSQL", "REST APIs", "Docker", "Redis", "Celery", "SQL", "Testing"],
+      "skills": [
+        "Python",
+        "Django",
+        "FastAPI",
+        "PostgreSQL",
+        "REST APIs",
+        "Docker",
+        "Redis",
+        "Celery",
+        "SQL",
+        "Testing"
+      ],
       "level": "Mid",
       "category": "Backend",
       "postedAt": "2025-01-14",
@@ -79,7 +478,18 @@
       "type": "Contract",
       "salary": "$70,000 - $100,000",
       "description": "Design and code beautiful, accessible user interfaces.",
-      "skills": ["Figma", "CSS", "HTML", "JavaScript", "React", "Accessibility", "Design Systems", "Prototyping", "User Research", "Animation"],
+      "skills": [
+        "Figma",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "React",
+        "Accessibility",
+        "Design Systems",
+        "Prototyping",
+        "User Research",
+        "Animation"
+      ],
       "level": "Mid",
       "category": "Design",
       "postedAt": "2025-01-11",
@@ -93,7 +503,18 @@
       "type": "Full-time",
       "salary": "$85,000 - $120,000",
       "description": "Build cross-platform mobile apps with React Native.",
-      "skills": ["React Native", "JavaScript", "TypeScript", "iOS", "Android", "Redux", "REST APIs", "Git", "Testing", "App Store"],
+      "skills": [
+        "React Native",
+        "JavaScript",
+        "TypeScript",
+        "iOS",
+        "Android",
+        "Redux",
+        "REST APIs",
+        "Git",
+        "Testing",
+        "App Store"
+      ],
       "level": "Mid",
       "category": "Mobile",
       "postedAt": "2025-01-09",
@@ -107,7 +528,18 @@
       "type": "Full-time",
       "salary": "$130,000 - $180,000",
       "description": "Build and deploy production ML systems at scale.",
-      "skills": ["Python", "PyTorch", "TensorFlow", "MLOps", "Docker", "Kubernetes", "AWS", "SQL", "Data Engineering", "LLMs"],
+      "skills": [
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "MLOps",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "SQL",
+        "Data Engineering",
+        "LLMs"
+      ],
       "level": "Senior",
       "category": "AI/ML",
       "postedAt": "2025-01-07",
@@ -121,7 +553,18 @@
       "type": "Full-time",
       "salary": "$80,000 - $115,000",
       "description": "Build complex enterprise Angular applications.",
-      "skills": ["Angular", "TypeScript", "RxJS", "NgRx", "REST APIs", "Jest", "HTML", "CSS", "Git", "Agile"],
+      "skills": [
+        "Angular",
+        "TypeScript",
+        "RxJS",
+        "NgRx",
+        "REST APIs",
+        "Jest",
+        "HTML",
+        "CSS",
+        "Git",
+        "Agile"
+      ],
       "level": "Mid",
       "category": "Frontend",
       "postedAt": "2025-01-13",
@@ -135,7 +578,18 @@
       "type": "Full-time",
       "salary": "$90,000 - $135,000",
       "description": "Protect company assets and analyze security threats.",
-      "skills": ["Network Security", "SIEM", "Python", "Linux", "Penetration Testing", "Firewall", "Compliance", "Incident Response", "Cryptography", "Risk Assessment"],
+      "skills": [
+        "Network Security",
+        "SIEM",
+        "Python",
+        "Linux",
+        "Penetration Testing",
+        "Firewall",
+        "Compliance",
+        "Incident Response",
+        "Cryptography",
+        "Risk Assessment"
+      ],
       "level": "Mid",
       "category": "Security",
       "postedAt": "2025-01-06",
