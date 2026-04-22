@@ -342,6 +342,178 @@
           ]
         }
       }
+    },
+    {
+      "id": "analysis-1774329725557",
+      "resumeText": "Ruchi Jaiswal\nLinkedin: https://www.linkedin.com/in/ruchi-jwal01/ Email: jaiswalruchi254@gmail.com\nGitHub: https://github.com/RJais0911 Mobile: +91-8318546208\nPROFESSIONAL SUMMARY\nAspiring Full Stack Developer with hands-on experience in Angular, Node.js, and DevOps practices including Docker and CI/CD\npipelines. Skilled in building scalable, high-performance web applications with secure authentication (JWT, RBAC) and optimized\nstate management using RxJS. Passionate about developing production-ready systems and improving deployment efficiency.\nINTERNSHIP\n Intern-Software Engineer Relinns Technologies Jan2026 – Mar 2026\n•Engineered scalable SPA using Angular (v16+), standalone components, TypeScript, modular architecture, optimized change\ndetection, and Angular control flow (@if, @for) with Reactive Forms and lazy loading for high-performance UI.\n• Implemented JWT-based authentication and RBAC using route guards and HTTP interceptors; integrated REST APIs via\nHttpClient and RxJS (Observables, switchMap, catchError) for secure, reactive state management and async data flow.\n Tech Stack: Angular, TypeScript, RxJS, SCSS, JWT, REST APIs\nPROJECTS\n ShopSphere- Multi Vendor Marketplace | Angular 18, DevOps Dec 2025-Jan2026\n• Developed scalable SPA using Angular 18, Standalone Components, Lazy Loading, optimizing initial load time by ~30%.\n• Implemented secure authentication using JWT, RBAC, Route Guards, HTTP Interceptors, ensuring protected routes and\nrobust session handling.\n• Integrated REST APIs (json-server) with HttpClient and RxJS (Observables, switchMap, catchError) for efficient\nasynchronous state management across products, cart, and users.\n• Developed high-performance UI using Angular Control Flow (@if, @for), optimized rendering, enabling seamless search,\nfiltering, and interactions across 100+ items, along with Cloudinary CDN integration for image optimization.\n• Designed API-driven Cart & Wishlist systems with CRUD operations and user-specific persistence, simulating real-world\nbackend workflows beyond localStorage, and built modular dashboards using component-based architecture and conditional\nrendering.\n• Enhanced UX and delivery pipeline by implementing Global Error Handling, Skeleton Loaders, Toast Notifications, Dark\nMode, and containerized deployment using Docker with CI/CD via GitHub Actions, deployed on Vercel (~80% faster\ndeployments).\n Tech Stack: Angular, TypeScript, RxJS, SCSS, JWT, Cloudinary, Docker, GitHub Actions, Vercel, json-server\nE-commerce Website for Electronics | Angular, Node.js, Express.js, MongoDB Mar 2024-Jul 2024\n• Developed a full-stack e-commerce platform using the MEAN stack to sell electronic items.\n• Designed a responsive UI with optimized category filtering, improving product discovery.\n• Created REST APIs for seamless frontend-backend communication.\n• Built an admin dashboard to manage 500+ products and track sales efficiently.\nTech Stack: Angular, Node.js, Express.js, MongoDB, HTML, CSS, Bootstrap\nCERTIFICATES\n• Cloud Computing - NPTEL (Funded by MOE, Govt. of India) Nov 2024\n• Complete Interview Preparation by GFG. Jul 2024\n• ChatGPT Advanced Data Analysis by Coursera April2024\nACHIEVEMENTS\n• Solved 120+ problems on LeetCode and 250+ on GeeksforGeeks, consistently improving problem-solving and coding proficiency.\n• Participated in SMART INDIA HACKATHON enhancing collaborative problem-solving and rapid prototyping skills.\nEDUCATION\n• Lovely Professional University Punjab, India\nBachelor of Technology - Computer Science and Engineering | CGPA: 8.01 Since August 2022\nKendriya Vidyalaya OEF Cantt Kanpur Kanpur, Uttar-Pradesh\n12th with Science (Senior Secondary) | Percentage: 82.4% April2021 - March2022\n10th with Science (Secondary Education) | CGPA: 8.9 April 2019 - March 2020",
+      "resumePreview": "Ruchi Jaiswal\nLinkedin: https://www.linkedin.com/in/ruchi-jwal01/ Email: jaiswalruchi254@gmail.com\nGitHub: https://github.com/RJais0911 Mobile: +91-8318546208\nPROFESSIONAL SUMMARY\nAspiring Full Stack...",
+      "analyzedAt": "2026-03-24T05:22:05.557Z",
+      "score": 75,
+      "experienceLevel": "entry",
+      "topSkills": [
+        "Angular",
+        "Node.js",
+        "DevOps",
+        "Docker",
+        "CI/CD",
+        "JWT"
+      ],
+      "suggestedRoles": [
+        "Full Stack Developer",
+        "Frontend Developer",
+        "Junior Software Engineer"
+      ],
+      "analysis": {
+        "id": "analysis-1774329725557",
+        "resumeText": "Ruchi Jaiswal\nLinkedin: https://www.linkedin.com/in/ruchi-jwal01/ Email: jaiswalruchi254@gmail.com\nGitHub: https://github.com/RJais0911 Mobile: +91-8318546208\nPROFESSIONAL SUMMARY\nAspiring Full Stack Developer with hands-on experience in Angular, Node.js, and DevOps practices including Docker and CI/CD\npipelines. Skilled in building scalable, high-performance web applications with secure authentication (JWT, RBAC) and optimized\nstate management using RxJS. Passionate about developing production-ready systems and improving deployment efficiency.\nINTERNSHIP\n Intern-Software Engineer Relinns Technologies Jan2026 – Mar 2026\n•Engineered scalable SPA using Angular (v16+), standalone components, TypeScript, modular architecture, optimized change\ndetection, and Angular control flow (@if, @for) with Reactive Forms and lazy loading for high-performance UI.\n• Implemented JWT-based authentication and RBAC using route guards and HTTP interceptors; integrated REST APIs via\nHttpClient and RxJS (Observables, switchMap, catchError) for secure, reactive state management and async data flow.\n Tech Stack: Angular, TypeScript, RxJS, SCSS, JWT, REST APIs\nPROJECTS\n ShopSphere- Multi Vendor Marketplace | Angular 18, DevOps Dec 2025-Jan2026\n• Developed scalable SPA using Angular 18, Standalone Components, Lazy Loading, optimizing initial load time by ~30%.\n• Implemented secure authentication using JWT, RBAC, Route Guards, HTTP Interceptors, ensuring protected routes and\nrobust session handling.\n• Integrated REST APIs (json-server) with HttpClient and RxJS (Observables, switchMap, catchError) for efficient\nasynchronous state management across products, cart, and users.\n• Developed high-performance UI using Angular Control Flow (@if, @for), optimized rendering, enabling seamless search,\nfiltering, and interactions across 100+ items, along with Cloudinary CDN integration for image optimization.\n• Designed API-driven Cart & Wishlist systems with CRUD operations and user-specific persistence, simulating real-world\nbackend workflows beyond localStorage, and built modular dashboards using component-based architecture and conditional\nrendering.\n• Enhanced UX and delivery pipeline by implementing Global Error Handling, Skeleton Loaders, Toast Notifications, Dark\nMode, and containerized deployment using Docker with CI/CD via GitHub Actions, deployed on Vercel (~80% faster\ndeployments).\n Tech Stack: Angular, TypeScript, RxJS, SCSS, JWT, Cloudinary, Docker, GitHub Actions, Vercel, json-server\nE-commerce Website for Electronics | Angular, Node.js, Express.js, MongoDB Mar 2024-Jul 2024\n• Developed a full-stack e-commerce platform using the MEAN stack to sell electronic items.\n• Designed a responsive UI with optimized category filtering, improving product discovery.\n• Created REST APIs for seamless frontend-backend communication.\n• Built an admin dashboard to manage 500+ products and track sales efficiently.\nTech Stack: Angular, Node.js, Express.js, MongoDB, HTML, CSS, Bootstrap\nCERTIFICATES\n• Cloud Computing - NPTEL (Funded by MOE, Govt. of India) Nov 2024\n• Complete Interview Preparation by GFG. Jul 2024\n• ChatGPT Advanced Data Analysis by Coursera April2024\nACHIEVEMENTS\n• Solved 120+ problems on LeetCode and 250+ on GeeksforGeeks, consistently improving problem-solving and coding proficiency.\n• Participated in SMART INDIA HACKATHON enhancing collaborative problem-solving and rapid prototyping skills.\nEDUCATION\n• Lovely Professional University Punjab, India\nBachelor of Technology - Computer Science and Engineering | CGPA: 8.01 Since August 2022\nKendriya Vidyalaya OEF Cantt Kanpur Kanpur, Uttar-Pradesh\n12th with Science (Senior Secondary) | Percentage: 82.4% April2021 - March2022\n10th with Science (Secondary Education) | CGPA: 8.9 April 2019 - March 2020",
+        "analyzedAt": "2026-03-24T05:22:05.557Z",
+        "score": {
+          "overall": 75,
+          "content": 70,
+          "formatting": 85,
+          "keywords": 95,
+          "impact": 80,
+          "breakdown": [
+            {
+              "category": "Work Experience Quality",
+              "score": 70,
+              "maxScore": 100,
+              "feedback": "The project descriptions are highly detailed and showcase significant technical depth and impact, using strong action verbs and quantification. However, the internship dates are listed in the future, which is a critical error that needs immediate correction."
+            },
+            {
+              "category": "Skills Alignment",
+              "score": 90,
+              "maxScore": 100,
+              "feedback": "The resume demonstrates a strong alignment of technical skills with target roles, explicitly listing a comprehensive and relevant tech stack across projects and the professional summary."
+            },
+            {
+              "category": "Education & Certifications",
+              "score": 80,
+              "maxScore": 100,
+              "feedback": "The education section is clear and relevant, complemented by valuable certifications that enhance the candidate's profile. Ensure the degree completion date is clearly stated."
+            },
+            {
+              "category": "Resume Structure",
+              "score": 65,
+              "maxScore": 100,
+              "feedback": "The resume has a clear, logical structure with good use of bullet points for readability. However, the internship dates are listed in the future, which is a significant structural and factual error that must be corrected."
+            },
+            {
+              "category": "Keyword Optimization",
+              "score": 95,
+              "maxScore": 100,
+              "feedback": "The resume is highly optimized with a rich density of relevant technical and industry-specific keywords, making it very ATS-friendly for Full Stack and DevOps roles."
+            }
+          ]
+        },
+        "strengths": [
+          "Detailed and quantified project descriptions, especially 'ShopSphere', showcasing strong technical implementation and impact.",
+          "Comprehensive technical skill set covering Angular, Node.js, DevOps (Docker, CI/CD), and database technologies.",
+          "Strong problem-solving aptitude demonstrated by LeetCode and GeeksforGeeks achievements.",
+          "Clear and keyword-rich professional summary effectively highlighting key skills and aspirations.",
+          "Proactive learning evidenced by relevant certifications and hackathon participation."
+        ],
+        "weaknesses": [
+          "Critical error with the internship dates (Jan2026 – Mar 2026) which are listed in the future.",
+          "Lack of specific metrics or business impact for the 'E-commerce Website for Electronics' project, unlike the 'ShopSphere' project.",
+          "The 'Education' section for the Bachelor's degree doesn't specify an expected graduation date, only 'Since August 2022'."
+        ],
+        "improvements": [
+          {
+            "priority": "high",
+            "category": "experience",
+            "suggestion": "Immediately correct the internship dates to reflect actual past experience. Future dates are a major red flag for recruiters and ATS systems.",
+            "example": "Change 'Jan2026 – Mar 2026' to 'Jan2023 – Mar 2023' (or the actual past dates)."
+          },
+          {
+            "priority": "medium",
+            "category": "content",
+            "suggestion": "Add quantifiable achievements or specific outcomes for the 'E-commerce Website for Electronics' project to demonstrate impact, similar to the 'ShopSphere' project.",
+            "example": "Instead of 'Designed a responsive UI with optimized category filtering, improving product discovery,' consider adding 'Designed a responsive UI with optimized category filtering, improving product discovery by X% (e.g., based on simulated user tests or hypothetical metrics).'"
+          },
+          {
+            "priority": "medium",
+            "category": "education",
+            "suggestion": "Clearly state the expected graduation date for your Bachelor's degree to provide a complete timeline to recruiters.",
+            "example": "Change 'Since August 2022' to 'August 2022 - May 2026 (Expected)' or similar."
+          }
+        ],
+        "extractedSkills": [
+          "Angular",
+          "Node.js",
+          "DevOps",
+          "Docker",
+          "CI/CD",
+          "JWT",
+          "RBAC",
+          "RxJS",
+          "TypeScript",
+          "SCSS",
+          "REST APIs",
+          "HttpClient",
+          "Cloudinary",
+          "GitHub Actions",
+          "Vercel",
+          "json-server",
+          "Express.js",
+          "MongoDB",
+          "HTML",
+          "CSS",
+          "Bootstrap",
+          "Cloud Computing",
+          "ChatGPT Advanced Data Analysis",
+          "Problem-solving",
+          "Coding",
+          "Collaborative problem-solving",
+          "Rapid prototyping"
+        ],
+        "experienceLevel": "entry",
+        "suggestedRoles": [
+          "Full Stack Developer",
+          "Frontend Developer",
+          "Junior Software Engineer",
+          "Web Developer",
+          "DevOps Engineer (Junior)"
+        ],
+        "keywords": [
+          "Full Stack Developer",
+          "Angular",
+          "Node.js",
+          "DevOps",
+          "Docker",
+          "CI/CD",
+          "TypeScript",
+          "RxJS",
+          "REST APIs",
+          "JWT",
+          "RBAC",
+          "MongoDB",
+          "Express.js",
+          "SPA",
+          "Scalable applications",
+          "Web applications",
+          "Authentication",
+          "State management",
+          "GitHub Actions",
+          "Vercel",
+          "Cloudinary",
+          "LeetCode",
+          "GeeksforGeeks"
+        ],
+        "atsCompatibility": {
+          "score": 90,
+          "issues": [
+            "Future dates in the experience section can confuse ATS or flag as an error.",
+            "Missing explicit graduation date for ongoing education."
+          ],
+          "passed": [
+            "Standard section headings (Summary, Experience, Projects, Education, Certificates, Achievements).",
+            "Clear, readable font and consistent formatting.",
+            "High density of relevant technical keywords aligned with target roles.",
+            "Effective use of bullet points for readability and parsing."
+          ]
+        }
+      }
     }
   ],
   "jobs": [
